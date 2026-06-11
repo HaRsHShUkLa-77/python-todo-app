@@ -61,12 +61,12 @@ def view_task():
     for i in task:
         print(i)
     
-def save_task():  #isko file handling ke through save kr sakte hai? write method se
+def save_task():  
     with open('save.txt', 'w')as f:
         for t in task:
             f.write(t+'\n')
 
-def load_task():   #isko read method se read bhi kr skte hai 
+def load_task():    
     task.clear()
     with open('save.txt', 'r')as lt:
         text=lt.readlines()
